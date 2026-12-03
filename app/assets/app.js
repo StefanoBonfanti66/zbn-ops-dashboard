@@ -221,16 +221,54 @@ function renderFlags(flags) {
   }).join("");
 }
 
+function renderAuditStatus(status) {
+  const el = document.getElementById("audit-status");
+  if (!el) return;
+  if (!status) {
+    el.innerHTML = `<article class="card"><div class="kpi-label">Stato sistema</div><p class="muted">Nessun dato audit disponibile.</p></article>`;
+    return;
+  }
+
+  const verdict = status.verdict || "UNKNOWN";
+  const badgeClass = verdict === "SOLIDO" ? "done" : verdict === "PARZIALE" ? "pending" : verdict === "FRAGILE" ? "urgent" : "snooze";
+  const flags = status.flags || {};
+  const when = status.generated_at || status.run_updated_at || status.fetched_at;
+  const date = when ? new Date(when).toLocaleString("it-IT", { dateStyle: "medium", timeStyle: "short" }) : "—";
+  const runLink = status.run_url
+    ? `<a href="${status.run_url}" target="_blank" rel="noopener">apri run</a>`
+    : "";
+
+  el.innerHTML = `
+    <article class="card">
+      <div class="kpi-label">Verdetto</div>
+      <div style="margin-top:8px">${badge(badgeClass, verdict)}</div>
+      <p class="muted">${status.note || ""}</p>
+    </article>
+    <article class="card">
+      <div class="kpi-label">Ultimo audit</div>
+      <div class="kpi-value" style="font-size:18px">${date}</div>
+      <p class="muted">Evento: ${status.event || "—"} · Gate: ${status.gate || "—"} ${runLink}</p>
+    </article>
+    <article class="card">
+      <div class="kpi-label">Critical flags</div>
+      <div class="kpi-value">${flags.total ?? "—"}</div>
+      <p class="muted">Critical ${flags.critical ?? 0} · High ${flags.high ?? 0} · Medium ${flags.medium ?? 0}</p>
+    </article>
+  `;
+}
+
 async function init() {
-  const [summary, projectsIndex, allProjects, followups, flags] = await Promise.all([
+  const [summary, projectsIndex, allProjects, followups, flags, auditStatus] = await Promise.all([
     loadJson("./data/portfolio-summary.json"),
     loadJson("./data/projects-index.json"),
     loadJson("./data/all-projects.json"),
     loadJson("./data/followup-items.json"),
     loadJson("./data/commercial-flags.json"),
+    loadJson("./data/audit-status.json").catch(() => null),
   ]);
 
   renderKpi(summary);
+  renderAuditStatus(auditStatus);
 
   const merged = buildProjectList(projectsIndex, allProjects);
   const applyFilters = setupProjectFilters(merged);
