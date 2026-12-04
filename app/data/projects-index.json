@@ -2,34 +2,36 @@
   {
     "slug": "ecommerce-vetronaviglio",
     "name": "Ecommerce Vetronaviglio",
-    "phase": "Esecuzione (MVP)",
-    "state": "blocked",
+    "phase": "Archiviato",
+    "state": "archived",
     "last_commit": "21f4239",
     "last_commit_relative": "7 giorni fa",
-    "next_action": "Attendere riscontro da Bettina/Federico dopo il giro sul sito aggiornato.",
+    "next_action": "Nessuna attività pianificata.",
     "revenue_eur": 0,
     "costs_eur": 0,
     "margin_eur": 0,
     "invoice_count": 0,
     "ledger_status": "template-only",
     "commercial_risk": "high",
-    "priority": "medium"
+    "priority": "low",
+    "machine": "UBUNTU"
   },
   {
     "slug": "vetronaviglio-report-visite",
     "name": "Vetronaviglio Report Visite",
-    "phase": "Esecuzione (live)",
-    "state": "blocked",
+    "phase": "Archiviato",
+    "state": "archived",
     "last_commit": "73c6456",
     "last_commit_relative": "5 mesi fa",
-    "next_action": "Incontro con Federico Rosi per validare prototipo e ottenere credenziali L:",
+    "next_action": "Nessuna attività pianificata.",
     "revenue_eur": null,
     "costs_eur": null,
     "margin_eur": null,
     "invoice_count": 0,
     "ledger_status": "template-only",
     "commercial_risk": "high",
-    "priority": "medium"
+    "priority": "low",
+    "machine": "UBUNTU"
   },
   {
     "slug": "vetronaviglio-cartiglio-automation",
@@ -45,23 +47,25 @@
     "invoice_count": 0,
     "ledger_status": "template-only",
     "commercial_risk": "high",
-    "priority": "medium"
+    "priority": "low",
+    "machine": "UBUNTU"
   },
   {
     "slug": "magie-su-excel",
     "name": "Magie su Excel",
-    "phase": "Da consegnare",
-    "state": "active",
+    "phase": "Archiviato",
+    "state": "archived",
     "last_commit": "8323391",
     "last_commit_relative": "5 mesi fa",
-    "next_action": "Usare lo script per eventuali nuovi file CSV/XLSX da Chiara o altri fornitori.",
+    "next_action": "Nessuna attività pianificata.",
     "revenue_eur": null,
     "costs_eur": null,
     "margin_eur": null,
     "invoice_count": 0,
     "ledger_status": "template-only",
     "commercial_risk": "high",
-    "priority": "medium"
+    "priority": "low",
+    "machine": "UBUNTU"
   },
   {
     "slug": "zetabytenexus-website",
@@ -77,9 +81,10 @@
     "invoice_count": 0,
     "ledger_status": "template-only",
     "commercial_risk": "high",
-    "priority": "medium",
+    "priority": "low",
     "overview_note": "../opencode-config/docs/obsidian/Progetto zetabytenexus-website – Overview.md",
-    "docs_path": "/data/workspace/Progetti/zetabytenexus-website/docs"
+    "docs_path": "/data/workspace/Progetti/zetabytenexus-website/docs",
+    "machine": "UBUNTU"
   },
   {
     "slug": "analisi-bollette",
@@ -95,7 +100,8 @@
     "invoice_count": 0,
     "ledger_status": "template-only",
     "commercial_risk": "medium",
-    "priority": "medium"
+    "priority": "low",
+    "machine": "UBUNTU"
   },
   {
     "slug": "gestione_spese_famiglia",
@@ -111,12 +117,13 @@
     "invoice_count": 0,
     "ledger_status": "template-only",
     "commercial_risk": "medium",
-    "priority": "medium"
+    "priority": "low",
+    "machine": "UBUNTU"
   },
   {
     "slug": "vetronaviglio-tracking-mvp",
     "name": "Vetronaviglio Tracking MVP",
-    "phase": "Demo conservata",
+    "phase": "Archiviato (demo conservata)",
     "state": "archived",
     "last_commit": "5eb9faa",
     "last_commit_relative": "20 giorni fa",
@@ -130,12 +137,13 @@
     "priority": "low",
     "overview_note": "../opencode-config/docs/obsidian/Progetto vetronaviglio-tracking-mvp – Overview.md",
     "docs_path": "/data/workspace/Progetti/vetronaviglio-tracking-mvp/docs",
-    "is_test": true
+    "is_test": true,
+    "machine": "UBUNTU"
   },
   {
     "slug": "vetronaviglio-listini-webapp",
     "name": "Vetronaviglio Listini Webapp",
-    "phase": "Validazione cliente",
+    "phase": "Validazione",
     "state": "active",
     "last_commit": "11e1316",
     "last_commit_relative": "13 giorni fa",
@@ -146,9 +154,10 @@
     "invoice_count": 0,
     "ledger_status": "template-only",
     "commercial_risk": "medium",
-    "priority": "high",
+    "priority": "low",
     "overview_note": "../opencode-config/docs/obsidian/Progetto vetronaviglio-listini-webapp – Overview.md",
-    "docs_path": "/data/workspace/Progetti/vetronaviglio-listini-webapp/docs"
+    "docs_path": "/data/workspace/Progetti/vetronaviglio-listini-webapp/docs",
+    "machine": "UBUNTU"
   },
   {
     "slug": "triathlon-planner-saas",
@@ -164,14 +173,15 @@
     "invoice_count": 0,
     "ledger_status": "template-only",
     "commercial_risk": "medium",
-    "priority": "medium",
+    "priority": "low",
     "overview_note": "../opencode-config/docs/obsidian/Progetto Triathlon Planner SaaS – Overview.md",
-    "docs_path": "/data/workspace/Progetti/triathlon-planner-saas/docs"
+    "docs_path": "/data/workspace/Progetti/triathlon-planner-saas/docs",
+    "machine": "UBUNTU"
   },
   {
     "slug": "agis-lab",
     "name": "Agis Lab",
-    "phase": "Risposte inviate a Viviano (censimento postazioni e agenti N-able; informazioni server APP-DEV-01 e APP-DB-01). Documentato obiettivo N-able da Ubuntu zbn-srv01 e urgenza sicurezza dati Martine (backup m.salins@vetronaviglio.it + SRVFS-VN, evidenze Veeam 16/11/2026 11:39).",
+    "phase": "Esecuzione",
     "state": "active",
     "last_commit": "8a52888",
     "last_commit_relative": "12 giorni fa",
@@ -181,13 +191,15 @@
     "margin_eur": null,
     "invoice_count": 0,
     "ledger_status": "template-only",
-    "commercial_risk": "medium"
+    "commercial_risk": "medium",
+    "priority": "low",
+    "machine": "UBUNTU"
   },
   {
     "slug": "vetronaviglio-gestione-energia",
     "name": "Vetronaviglio Gestione Energia",
-    "phase": "delivery",
-    "state": "pending",
+    "phase": "Da avviare",
+    "state": "active",
     "last_commit": "b99b414",
     "last_commit_relative": "1 mesi fa",
     "next_action": "Inviare a mano la bozza email a Rosanna con allegato `spesa_soffiaggio.xlsx` (approvazione Stefano prima dell'invio)",
@@ -196,6 +208,8 @@
     "margin_eur": null,
     "invoice_count": 0,
     "ledger_status": "template-only",
-    "commercial_risk": "medium"
+    "commercial_risk": "medium",
+    "priority": "low",
+    "machine": "UBUNTU"
   }
 ]
