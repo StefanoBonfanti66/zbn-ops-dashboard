@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T19:56:18.389Z",
-  "projects_active": 8,
+  "generated_at": "2026-12-04T20:40:15.110Z",
+  "projects_active": 15,
   "projects_closed": 0,
-  "projects_unclassified": 8,
+  "projects_unclassified": 1,
   "followup_urgent": 3,
   "followup_pending": 5,
   "followup_snooze": 1,
   "commercial_flags_high": 5,
-  "commercial_flags_medium": 6,
+  "commercial_flags_medium": 13,
   "projects_test_count": 1,
   "revenue_total_eur": 0,
   "invoices_total": 0,
-  "ledger_template_only_count": 11
+  "ledger_template_only_count": 18
 }

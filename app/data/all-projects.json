@@ -19,7 +19,13 @@
     "github_url": "https://github.com/StefanoBonfanti66/MttWatchFace",
     "local_path_guess": "C:\\Users\\localadm\\github\\MttWatchFace",
     "project_where_command": "/project-where MttWatchFace",
-    "opencode_command": "cd C:\\Users\\localadm\\github\\MttWatchFace && opencode"
+    "opencode_command": "cd C:\\Users\\localadm\\github\\MttWatchFace && opencode",
+    "_phase": "Da avviare",
+    "_state": "active",
+    "_commercial_risk": "medium",
+    "_revenue_eur": null,
+    "_invoice_count": 0,
+    "_ledger_status": "template-only"
   },
   {
     "name": "Previsioni_costo_economico",
@@ -107,7 +113,13 @@
     "github_url": "https://github.com/StefanoBonfanti66/dev-control-center",
     "local_path_guess": "C:\\Users\\localadm\\github\\dev-control-center",
     "project_where_command": "/project-where dev-control-center",
-    "opencode_command": "cd C:\\Users\\localadm\\github\\dev-control-center && opencode"
+    "opencode_command": "cd C:\\Users\\localadm\\github\\dev-control-center && opencode",
+    "_phase": "Da avviare",
+    "_state": "active",
+    "_commercial_risk": "medium",
+    "_revenue_eur": null,
+    "_invoice_count": 0,
+    "_ledger_status": "template-only"
   },
   {
     "name": "energia_consumi_produzione",
@@ -157,7 +169,13 @@
     "github_url": "",
     "local_path_guess": "C:\\Users\\localadm\\github\\github.io",
     "project_where_command": "/project-where github.io",
-    "opencode_command": "cd C:\\Users\\localadm\\github\\github.io && opencode"
+    "opencode_command": "cd C:\\Users\\localadm\\github\\github.io && opencode",
+    "_phase": "Da avviare",
+    "_state": "active",
+    "_commercial_risk": "medium",
+    "_revenue_eur": null,
+    "_invoice_count": 0,
+    "_ledger_status": "template-only"
   },
   {
     "name": "ingressi-piscina-app",
@@ -168,7 +186,13 @@
     "github_url": "https://github.com/StefanoBonfanti66/ingressi-piscina-app",
     "local_path_guess": "C:\\Users\\localadm\\github\\ingressi-piscina-app",
     "project_where_command": "/project-where ingressi-piscina-app",
-    "opencode_command": "cd C:\\Users\\localadm\\github\\ingressi-piscina-app && opencode"
+    "opencode_command": "cd C:\\Users\\localadm\\github\\ingressi-piscina-app && opencode",
+    "_phase": "Da avviare",
+    "_state": "active",
+    "_commercial_risk": "medium",
+    "_revenue_eur": null,
+    "_invoice_count": 0,
+    "_ledger_status": "template-only"
   },
   {
     "name": "magazzino-articoli-smistamento",
@@ -190,7 +214,13 @@
     "github_url": "https://github.com/StefanoBonfanti66/opencode-config",
     "local_path_guess": "C:\\Users\\localadm\\github\\opencode-config",
     "project_where_command": "/project-where opencode-config",
-    "opencode_command": "cd C:\\Users\\localadm\\github\\opencode-config && opencode"
+    "opencode_command": "cd C:\\Users\\localadm\\github\\opencode-config && opencode",
+    "_phase": "Manutenzione",
+    "_state": "active",
+    "_commercial_risk": "medium",
+    "_revenue_eur": null,
+    "_invoice_count": 0,
+    "_ledger_status": "template-only"
   },
   {
     "name": "procoach",
@@ -201,7 +231,13 @@
     "github_url": "https://github.com/StefanoBonfanti66/procoach",
     "local_path_guess": "C:\\Users\\localadm\\github\\procoach",
     "project_where_command": "/project-where procoach",
-    "opencode_command": "cd C:\\Users\\localadm\\github\\procoach && opencode"
+    "opencode_command": "cd C:\\Users\\localadm\\github\\procoach && opencode",
+    "_phase": "Da avviare",
+    "_state": "active",
+    "_commercial_risk": "medium",
+    "_revenue_eur": null,
+    "_invoice_count": 0,
+    "_ledger_status": "template-only"
   },
   {
     "name": "triathlon-planner-saas",
@@ -231,6 +267,12 @@
     "github_url": "https://github.com/StefanoBonfanti66/triathlon-starter",
     "local_path_guess": "C:\\Users\\localadm\\github\\triathlon-starter",
     "project_where_command": "/project-where triathlon-starter",
-    "opencode_command": "cd C:\\Users\\localadm\\github\\triathlon-starter && opencode"
+    "opencode_command": "cd C:\\Users\\localadm\\github\\triathlon-starter && opencode",
+    "_phase": "Da avviare",
+    "_state": "active",
+    "_commercial_risk": "medium",
+    "_revenue_eur": null,
+    "_invoice_count": 0,
+    "_ledger_status": "template-only"
   }
 ]
