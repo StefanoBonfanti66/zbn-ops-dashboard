@@ -1,7 +1,21 @@
 {
   "repo": "StefanoBonfanti66/opencode-config",
-  "fetched_at": "2026-12-04T01:47:35.596Z",
-  "verdict": "UNKNOWN",
-  "gate": "unknown",
-  "note": "gh non disponibile o non autenticato"
+  "fetched_at": "2026-12-04T11:05:58.491Z",
+  "run_id": "47186577860",
+  "run_url": "https://github.com/StefanoBonfanti66/opencode-config/actions/runs/47186577860",
+  "event": "push",
+  "head_sha": "59c367fee07489f8331f6cd425b747ae13fa8e87",
+  "run_status": "completed",
+  "run_conclusion": "success",
+  "run_created_at": "2026-12-03T19:34:56Z",
+  "run_updated_at": "2026-12-03T19:39:28Z",
+  "verdict": "PARZIALE",
+  "gate": "pass",
+  "generated_at": "2026-12-03T19:39:22Z",
+  "flags": {
+    "total": 5,
+    "critical": 1,
+    "high": 1,
+    "medium": 3
+  }
 }
