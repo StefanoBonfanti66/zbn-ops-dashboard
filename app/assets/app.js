@@ -16,6 +16,7 @@ function stateLabel(state) {
     closed: "CHIUSO",
     archived: "ARCHIVIATO",
     unknown: "SCONOSCIUTO",
+    "non-zbn": "NON ZBN",
   };
   return labels[state] || state;
 }
@@ -112,7 +113,7 @@ function buildProjectList(projectsIndex, allProjects) {
       map[slug] = {
         slug,
         name: p.name,
-        state: p._state || "unknown",
+        state: p._state || "non-zbn",
         priority: p.priority || "medium",
         phase: p._phase || "-",
         next_action: p.next_action || "-",
