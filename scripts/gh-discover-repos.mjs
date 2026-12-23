@@ -70,7 +70,18 @@ function getRepoInfo(repoName) {
   const commit = gh(`api repos/${fullName}/commits?per_page=1`);
   if (!commit) return null;
 
-  const data = JSON.parse(commit);
+  if (typeof commit === "object" && commit.__gh_error) {
+    console.warn(`[gh-discover-repos] ${repoName}: errore recupero ultimo commit (API) - repo saltato, valori esistenti preservati (${commit.message || "errore sconosciuto"})`);
+    return null;
+  }
+
+  let data;
+  try {
+    data = JSON.parse(commit);
+  } catch (e) {
+    console.warn(`[gh-discover-repos] ${repoName}: risposta ultimo commit non valida - repo saltato, valori esistenti preservati (${e.message})`);
+    return null;
+  }
   if (!data.length) return null;
 
   const sha = data[0].sha.slice(0, 7);
